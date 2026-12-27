@@ -1,78 +1,15 @@
-# Ciao! 👋 Sono Christian
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/copertina-scuro.svg"><img src="assets/copertina-chiaro.svg" width="100%" alt="Christian Koscielniak Pinto. SOC analyst, sysadmin per IBM Italia, creo app per Mac."></picture></p>
 
-> **Front-end Developer & UI/UX Designer** con oltre 4 anni di esperienza
+<p align="center"><a href="soc/README.md"><img src="assets/soc.svg" width="96" alt="SOC"></a><a href="sistemi/README.md"><img src="assets/sistemi.svg" width="96" alt="Sistemi"></a><a href="hardening/README.md"><img src="assets/hardening.svg" width="96" alt="Hardening"></a><a href="devops/README.md"><img src="assets/devops.svg" width="96" alt="DevOps"></a><a href="sviluppo/README.md"><img src="assets/sviluppo.svg" width="96" alt="Sviluppo"></a><a href="folio/README.md"><img src="assets/folio.svg" width="96" alt="Folio"></a></p>
 
-Sono appassionato di sviluppo front-end e progettazione di interfacce utente performanti e intuitive. Mi concentro su **React**, **Next.js** e tecnologie moderne, con particolare attenzione all'**usabilità** e all'**accessibilità**.
+<p align="center">Apri una cartella per saperne di più</p>
 
-## 🚀 Cosa sto facendo ora
+Ciao, sono Christian. Mi occupo di cybersecurity come SOC analyst, anche se in questo periodo lavoro soprattutto come sysadmin per IBM Italia, con un po' di hardening e DevOps.
 
-- 🔭 Lavoro come **Freelance Developer** sviluppando soluzioni web innovative
-- 🍎 Sto esplorando lo sviluppo di **app native per macOS** con **Rust Core** e **Swift** 
-- 🌱 Approfondisco l'integrazione tra tecnologie diverse tramite bridge di comunicazione
-- 💼 Creo plug-in e soluzioni e-commerce personalizzate
+Prima ho passato più di quattro anni a sviluppare siti e interfacce, e programmare mi piace ancora. Adesso sto lavorando a [Folio](https://folioformac.netlify.app/), un'app per Mac che colora le cartelle del Finder. È in beta e si può già provare. L'altro progetto a cui tengo è [ORION OS](https://github.com/ChrisKp1710/ORION-OS), un sistema operativo che sto scrivendo in Rust.
 
-## 💻 Le mie competenze principali
+### Contatti
 
-### Frontend
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+Se hai un progetto in mente o vuoi farmi una domanda, scrivimi a [christian@kodechris.dev](mailto:christian@kodechris.dev). Parlo italiano, inglese e portoghese.
 
-### Styling & Design
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Ant Design](https://img.shields.io/badge/-Ant%20Design-0170FE?style=flat-square&logo=ant-design&logoColor=white)
-![Material UI](https://img.shields.io/badge/-Material%20UI-0081CB?style=flat-square&logo=material-ui&logoColor=white)
-
-### Mobile & Desktop
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
-![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
-
-### Backend & Tools
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-## 🎯 Progetti destacados
-
-### 🔌 Global Discount Plugin
-Plugin WordPress/WooCommerce per gestione automatizzata delle scontistiche e-commerce
-- **Tech Stack**: React, Tailwind CSS, PHP, WordPress API
-- **Features**: Interfaccia minimalista, integrazione nativa, gestione sconti stagionali
-
-### 📊 Piattaforma FWA Monitoring (Fastweb)
-Sistema interno per monitoraggio antenne FWA
-- **Tech Stack**: React, Redux, Ant Design, OpenLayers
-- **Features**: Dashboard real-time, visualizzazione mappe, gestione stati
-
-### 🍎 JSON Pro Viewer
-App nativa macOS per sviluppatori
-- **Tech Stack**: macOS native, Swift
-- **Features**: Formattazione, confronto, minificazione e debug JSON
-
-## 📈 GitHub Stats
-
-![Christian's GitHub stats](https://github-readme-stats.vercel.app/api?username=ChrisKp1710&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ChrisKp1710&layout=compact&theme=radical)
-
-## 🌐 Dove trovarmi
-
-- 🌍 **Website**: [kodechris.dev](https://kodechris.dev)
-- 📧 **Email**: christian@kodechris.dev
-- 💼 **LinkedIn**: [Profilo LinkedIn](https://linkedin.com/in/TUO_PROFILO)
-- 📱 **Telefono**: 373 7503157
-
-## 🎨 Fun Facts
-
-- 🎯 Sono specializzato nella creazione di interfacce che uniscono **estetica** e **funzionalità**
-- 🔧 Mi piace esplorare l'integrazione tra tecnologie diverse (web, mobile, desktop)
-- 🌟 Sono sempre alla ricerca di nuove sfide tecniche e progetti innovativi
-- 🇮🇹 Parlo italiano, inglese e portoghese
-
----
-
-💡 **Sempre aperto a nuove opportunità di collaborazione!** 
-Se hai un progetto interessante, [contattami](mailto:christian@kodechris.dev)!
+Gli altri miei lavori sono su [kodechris.dev](https://kodechris.dev).
